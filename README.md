@@ -19,6 +19,7 @@ Raw-input-producing structures include:
 * `iron_deposit`
 * `copper_deposit`
 * `wood_deposit`
+* `quartz_deposit`
 * `computer_parts_bin`
 * `body_of_water`
 
@@ -65,7 +66,7 @@ The following layout specifies a factory that, over the first time step, produce
   * Cannot shift an item onto a non-conveyor tile unless feeding into an intake port of a producing structure.
 * Recyclers have their ports to the right of their facing vector.
 * Level 2 assemblers and level 2 furnaces have their outtake to the right of their facing vector.
-* Chemical plants occupy a `3 × 3` tile footprint, regardless of what the wiki states.
+* Chemical plants and synthesizers occupy a `3 × 3` tile footprint, regardless of what the wiki states.
 
 ---
 
